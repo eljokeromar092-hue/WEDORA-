@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEDORA — تفاصيل المصورين والأماكن</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="524220cbefa0f7a8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172B35',
+        'champagne': '#E8D8C6',
+        'gold': '#C6A477',
+        'ivory': '#F7F4EF',
+        'charcoal': '#252525',
+        'role-bride': '#B85C7A',
+        'role-groom': '#2B5B84',
+        'role-provider': '#1E6F50',
+        'role-management': '#6B4C8C',
+        'role-field': '#B46914',
+        'status-pending': '#B46914',
+        'status-confirmed': '#1D5E9A',
+        'status-progress': '#6B4C8C',
+        'status-completed': '#1E6F50',
+        'status-cancelled': '#BA1A1A',
+        'status-attention': '#C2410C',
+        'light-primary': '#172B35',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8D8C6',
+        'light-on-primary-container': '#172B35',
+        'light-secondary': '#755A33',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD7A6',
+        'light-on-secondary-container': '#291800',
+        'light-tertiary': '#211102',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#382511',
+        'light-on-tertiary-container': '#FFDCBE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#252525',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3EFE8',
+        'light-surface-container': '#EDE7DE',
+        'light-surface-container-high': '#E8E1D6',
+        'light-surface-container-highest': '#E2DBD0',
+        'light-on-surface': '#252525',
+        'light-surface-variant': '#E8D8C6',
+        'light-on-surface-variant': '#43474B',
+        'light-outline': '#73787B',
+        'light-outline-variant': '#C3C7CB',
+        'light-inverse-surface': '#172B35',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#C6A477',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-28 overflow-x-hidden">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-surface-container-high px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../home-explore/HomeExplore.html" aria-label="العودة للرئيسية" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+        <span class="material-symbols-outlined text-title-lg">arrow_forward</span>
+      </a>
+
+      <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">التصوير وأماكن السيشن</span>
+
+      <button id="fav-btn" type="button" aria-label="حفظ في المفضلة" aria-pressed="false" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+        <span id="fav-icon" class="material-symbols-outlined text-title-lg">favorite</span>
+      </button>
+    </header>
+
+    <!-- Main Detail Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl">
+
+      <!-- Mode Switcher: Photographer vs Shoot Location -->
+      <section class="px-page-margin pt-gutter-lg">
+        <div class="grid grid-cols-2 gap-gutter-sm p-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <button type="button" data-view="photographer" class="mode-btn min-h-10 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">
+            استوديو عدسة النخبة
+          </button>
+          <button type="button" data-view="location" class="mode-btn min-h-10 rounded-sm text-light-on-surface font-label text-label-md">
+            فيلا الياسمين (لوكيشن)
+          </button>
+        </div>
+      </section>
+
+      <!-- Hero Visual -->
+      <section class="px-page-margin">
+        <div class="relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low h-52">
+          <img id="hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCV5Gim8xUfxTsJrxrb3km6PXcsDwVzXwpJMsxnVVmJI0HR6sekhtlHBawSm8YeaCpDLEm-elFLGJqaCYGFpHE7Rc8MaJhXr9qNqadLBpFpvYCO1NZuHwgFYx6_uNh9J_wiTVxmkORFab1IOAMrDQNoYsTOFuU406prW1b8g46w630NFxQgzJcM0-fiTOlHbSXTmR2pS2ZfnkJhYxX196LU7e4_OdrP-JYB3E3egnQjbyPKjcRN48PU_a0nZAGTQ7j8" alt="استوديو عدسة النخبة للتصوير" class="w-full h-full object-cover" data-stitch-original-src="c6f8d2406fc515dd===../../images/photographer_editorial.jpg">
+          <div class="absolute bottom-gutter-md right-gutter-md inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant">
+            <span class="material-symbols-outlined text-body-md text-status-confirmed" aria-hidden="true">verified</span>
+            <span id="hero-badge" data-design-text-token="label-sm" class="font-label text-label-sm">فريق تصوير معتمد</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Entity Title & Meta -->
+      <section class="px-page-margin flex flex-col gap-gutter-sm">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <h1 id="entity-title" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary text-balance">
+            استوديو عدسة النخبة
+          </h1>
+          <span class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-body-md text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">4.9 (94)</span>
+          </span>
+        </div>
+
+        <p id="entity-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          تغطية فوتوغرافية وسينمائية متكاملة لحفلات الزفاف وجلسات ما قبل الزفاف في كفر الدوار والإسكندرية.
+        </p>
+      </section>
+
+      <!-- Key Attributes -->
+      <section class="px-page-margin grid grid-cols-3 gap-gutter-sm items-stretch">
+        <div class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">photo_camera</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">الفريق</span>
+          <span id="attr-1" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">2 مصور + فيديو</span>
+        </div>
+
+        <div class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">التسليم</span>
+          <span id="attr-2" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ألبوم + رقمي</span>
+        </div>
+
+        <div class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-lg text-status-completed" aria-hidden="true">schedule</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">التغطية</span>
+          <span id="attr-3" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">يوم كامل</span>
+        </div>
+      </section>
+
+      <!-- Deliverables & Pricing -->
+      <section class="px-page-margin flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">محتويات الباقة</h2>
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface">
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-status-completed" aria-hidden="true">check_circle</span>
+              <span id="inc-1" data-design-text-token="body-md">150 صورة معدلة باحترافية + تسليم النسخة الرقمية</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-status-completed" aria-hidden="true">check_circle</span>
+              <span id="inc-2" data-design-text-token="body-md">فيديو سينمائي قصير (Reels) + برومو الزفاف</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-status-completed" aria-hidden="true">check_circle</span>
+              <span id="inc-3" data-design-text-token="body-md">ألبوم طباعة فاخرة مقاس 30×40 سم</span>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Sticky Booking Bar -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-[390px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">سعر الباقة</span>
+        <span id="sticky-price" data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">8,500 ج.م</span>
+      </div>
+
+      <a href="../booking-schedule/BookingSchedule.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label hover:bg-charcoal transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">احجز الموعد الآن</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="c6f8d2406fc515dd===../../images/photographer_editorial.jpg|||142459018f25cbe2===../../images/photoshoot_villa.jpg">
+    (function () {
+      var data = {
+        photographer: {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCV5Gim8xUfxTsJrxrb3km6PXcsDwVzXwpJMsxnVVmJI0HR6sekhtlHBawSm8YeaCpDLEm-elFLGJqaCYGFpHE7Rc8MaJhXr9qNqadLBpFpvYCO1NZuHwgFYx6_uNh9J_wiTVxmkORFab1IOAMrDQNoYsTOFuU406prW1b8g46w630NFxQgzJcM0-fiTOlHbSXTmR2pS2ZfnkJhYxX196LU7e4_OdrP-JYB3E3egnQjbyPKjcRN48PU_a0nZAGTQ7j8',
+          badge: 'فريق تصوير معتمد',
+          title: 'استوديو عدسة النخبة',
+          desc: 'تغطية فوتوغرافية وسينمائية متكاملة لحفلات الزفاف وجلسات ما قبل الزفاف في كفر الدوار والإسكندرية.',
+          a1: '2 مصور + فيديو',
+          a2: 'ألبوم + رقمي',
+          a3: 'يوم كامل',
+          i1: '150 صورة معدلة باحترافية + تسليم النسخة الرقمية',
+          i2: 'فيديو سينمائي قصير (Reels) + برومو الزفاف',
+          i3: 'ألبوم طباعة فاخرة مقاس 30×40 سم',
+          price: '8,500 ج.م'
+        },
+        location: {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMxxN6ev3FLJ5jZd4ppUeCj80IvE2Qiq_glNzcoeAJHSYVKx91JeHfEacapRbbUxMffWcyNKiTb86Ah8b_yA6eFXuldrBWNDhJEGMBw_DtzG1CI0q6p-0cPzdiGUhxXOI7wJ_2pp18H74KpFcqfyhTDw-s0OWT8TnGbJetOTmOR_EMedCit2sxokr19Ub0ayJnJkiAIxgHgombQRbSUVe-U2U5ps0G3z5SOAM2U9TD6PAjtTM-oGILqoGy',
+          badge: 'لوكيشن تصوير خارجي',
+          title: 'فيلا الياسمين للتصوير',
+          desc: 'حديقة كلاسيكية وأقواس حجرية بإضاءة طبيعية مثالية لجلسات التصوير الخاصة والسيشن قبل الزفاف.',
+          a1: 'حديقة + قصر',
+          a2: 'غرفة تجهيز',
+          a3: 'ساعتان',
+          i1: 'تصريح تصوير خاص لمدة ساعتين مع الخصوصية الكاملة',
+          i2: 'غرفة مكيفة لتجهيز العروسين وتبديل الملابس',
+          i3: 'إضاءة مسائية وإمكانية التصوير في 6 زوايا مختلفة',
+          price: '2,200 ج.م'
+        }
+      };
+
+      document.querySelectorAll('.mode-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var v = btn.getAttribute('data-view');
+          var d = data[v];
+          document.querySelectorAll('.mode-btn').forEach(function (b) {
+            b.className = b === btn
+              ? 'mode-btn min-h-10 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md'
+              : 'mode-btn min-h-10 rounded-sm text-light-on-surface font-label text-label-md';
+          });
+          document.getElementById('hero-img').src = d.img;
+          document.getElementById('hero-badge').textContent = d.badge;
+          document.getElementById('entity-title').textContent = d.title;
+          document.getElementById('entity-desc').textContent = d.desc;
+          document.getElementById('attr-1').textContent = d.a1;
+          document.getElementById('attr-2').textContent = d.a2;
+          document.getElementById('attr-3').textContent = d.a3;
+          document.getElementById('inc-1').textContent = d.i1;
+          document.getElementById('inc-2').textContent = d.i2;
+          document.getElementById('inc-3').textContent = d.i3;
+          document.getElementById('sticky-price').textContent = d.price;
+        });
+      });
+
+      var favBtn = document.getElementById('fav-btn');
+      var favIcon = document.getElementById('fav-icon');
+      favBtn.addEventListener('click', function () {
+        var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+        favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        favIcon.style.fontVariationSettings = pressed ? "'FILL' 0" : "'FILL' 1";
+        favIcon.className = pressed ? 'material-symbols-outlined text-title-lg' : 'material-symbols-outlined text-title-lg text-role-bride';
+      });
+    })();
+  </script>
+
+
+</body></html>

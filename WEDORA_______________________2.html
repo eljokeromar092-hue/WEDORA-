@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEDORA — الحجز وتحديد الموعد</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="524220cbefa0f7a8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172B35',
+        'champagne': '#E8D8C6',
+        'gold': '#C6A477',
+        'ivory': '#F7F4EF',
+        'charcoal': '#252525',
+        'role-bride': '#B85C7A',
+        'role-groom': '#2B5B84',
+        'role-provider': '#1E6F50',
+        'role-management': '#6B4C8C',
+        'role-field': '#B46914',
+        'status-pending': '#B46914',
+        'status-confirmed': '#1D5E9A',
+        'status-progress': '#6B4C8C',
+        'status-completed': '#1E6F50',
+        'status-cancelled': '#BA1A1A',
+        'status-attention': '#C2410C',
+        'light-primary': '#172B35',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8D8C6',
+        'light-on-primary-container': '#172B35',
+        'light-secondary': '#755A33',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD7A6',
+        'light-on-secondary-container': '#291800',
+        'light-tertiary': '#211102',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#382511',
+        'light-on-tertiary-container': '#FFDCBE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#252525',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3EFE8',
+        'light-surface-container': '#EDE7DE',
+        'light-surface-container-high': '#E8E1D6',
+        'light-surface-container-highest': '#E2DBD0',
+        'light-on-surface': '#252525',
+        'light-surface-variant': '#E8D8C6',
+        'light-on-surface-variant': '#43474B',
+        'light-outline': '#73787B',
+        'light-outline-variant': '#C3C7CB',
+        'light-inverse-surface': '#172B35',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#C6A477',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-28 overflow-x-hidden">
+
+    <!-- Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-surface-container-high px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../venue-details/VenueDetails.html" aria-label="العودة لتفاصيل القاعة" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg">arrow_forward</span>
+      </a>
+
+      <div class="flex flex-col items-center">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">تحديد الموعد والحجز</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">الخطوة ٢ من ٣</span>
+      </div>
+
+      <span class="w-11"></span>
+    </header>
+
+    <!-- Main Booking Flow -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Selected Entity Summary -->
+      <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAv2C5bOldhfZveSXu2QDrj73L3z1mi-Zp5Jz1xjCMpPD5uCiJHFLr9INsGuy7DhxJ13Qi2cwTftTbvE-pixNHc1mKm5MjKJ9YgRAFS5z9kRSXP86lr69bCzFf_kvxgQqBPfnoaMgoNAefl1UIwLRGyih4b1QPUyP_EvkvUfH5OdYYWrbu1JFp54XzdqCnOtF6uqLsIYWvrBUarj_3uKwPo_5nHKNRc9RW7Z-LLhgnd_t84SgvCZT3JSbvM" alt="قاعة لؤلؤة النيل الملكية" class="w-20 h-20 rounded-md object-cover shrink-0" data-stitch-original-src="98c870b7524d2f32===../../images/venue_grand_hall.jpg">
+        <div class="flex-1 flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">قاعة لؤلؤة النيل الملكية</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">الباقة الذهبية · كفر الدوار</p>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary tabular-nums">45,000 ج.م</span>
+        </div>
+      </article>
+
+      <!-- Booking Type -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">نوع الطلب</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-type="preview" aria-pressed="true" class="booking-type-btn p-gutter-md rounded-md bg-light-primary text-light-on-primary border border-light-primary flex flex-col gap-gutter-xs text-right">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">حجز معاينة مجانية</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-champagne">زيارة القاعة مع منسقنا</span>
+          </button>
+
+          <button type="button" data-type="deposit" aria-pressed="false" class="booking-type-btn p-gutter-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant flex flex-col gap-gutter-xs text-right hover:border-gold">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">حجز يوم الزفاف</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">عربون 5,000 ج.م</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Calendar Date Picker -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">اختر التاريخ</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">ديسمبر 2026</span>
+        </div>
+
+        <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="grid grid-cols-7 gap-gutter-xs text-center text-light-on-surface-variant font-label text-label-sm">
+            <span>س</span><span>ح</span><span>ن</span><span>ث</span><span>ر</span><span>خ</span><span>ج</span>
+          </div>
+          <div class="grid grid-cols-7 gap-gutter-xs text-center tabular-nums">
+            <span class="py-2 text-body-sm text-light-on-surface-variant">20</span>
+            <span class="py-2 text-body-sm text-light-on-surface-variant">21</span>
+            <span class="py-2 text-body-sm text-light-on-surface-variant">22</span>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">23</button>
+            <button type="button" aria-pressed="true" class="cal-day py-2 rounded-sm text-label-md bg-light-primary text-light-on-primary">24</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">25</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">26</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">27</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">28</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">29</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">30</button>
+            <button type="button" class="cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low">31</button>
+            <span class="py-2 text-body-sm text-light-on-surface-variant">1</span>
+            <span class="py-2 text-body-sm text-light-on-surface-variant">2</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Time Slots -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">الوقت المناسب</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" class="slot-btn min-h-11 px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">
+            4:30 م
+          </button>
+          <button type="button" aria-pressed="true" class="slot-btn min-h-11 px-gutter-sm py-gutter-sm rounded-md bg-light-primary-container border border-gold text-light-on-primary-container font-label text-label-md">
+            6:00 م
+          </button>
+          <button type="button" class="slot-btn min-h-11 px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">
+            7:30 م
+          </button>
+        </div>
+      </section>
+
+      <!-- Guest Count Stepper -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex items-center justify-between">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">عدد الضيوف المتوقع</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">الحد الأقصى للقاعة 450 ضيف</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="guest-minus" type="button" aria-label="تقليل العدد" class="w-10 h-10 rounded-full bg-light-surface-container-low text-light-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">remove</span>
+          </button>
+          <span id="guest-count" data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums min-w-[40px] text-center">300</span>
+          <button id="guest-plus" type="button" aria-label="زيادة العدد" class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container border border-gold inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">add</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Confirmation Banner (hidden until tapped) -->
+      <div id="confirm-banner" hidden class="rounded-lg bg-light-primary-container border border-gold p-gutter-lg flex items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-headline-md text-status-completed" aria-hidden="true">check_circle</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">تم تسجيل طلب الموعد بنجاح</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">سيتواصل معك منسق WEDORA لتأكيد الزيارة خلال 15 دقيقة.</span>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Sticky Confirm Bar -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-[390px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span id="summary-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">موعد المعاينة</span>
+        <span id="summary-value" data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">24 ديسمبر · 6:00 م</span>
+      </div>
+
+      <!-- COMPONENT: button-primary -->
+      <button id="confirm-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center min-h-12 px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label hover:bg-charcoal transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg" class="text-label-lg">تأكيد الموعد</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var selectedDay = '24';
+      var selectedTime = '6:00 م';
+      var guests = 300;
+      var summaryValue = document.getElementById('summary-value');
+      var guestEl = document.getElementById('guest-count');
+
+      function updateSummary() {
+        summaryValue.textContent = selectedDay + ' ديسمبر · ' + selectedTime;
+      }
+
+      document.querySelectorAll('.cal-day').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.cal-day').forEach(function (b) {
+            b.className = 'cal-day py-2 rounded-sm text-body-sm text-light-on-surface hover:bg-light-surface-container-low';
+          });
+          btn.className = 'cal-day py-2 rounded-sm text-label-md bg-light-primary text-light-on-primary';
+          selectedDay = btn.textContent.trim();
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('.slot-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.slot-btn').forEach(function (b) {
+            b.className = 'slot-btn min-h-11 px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md';
+          });
+          btn.className = 'slot-btn min-h-11 px-gutter-sm py-gutter-sm rounded-md bg-light-primary-container border border-gold text-light-on-primary-container font-label text-label-md';
+          selectedTime = btn.textContent.trim();
+          updateSummary();
+        });
+      });
+
+      document.getElementById('guest-minus').addEventListener('click', function () {
+        if (guests > 100) { guests -= 50; guestEl.textContent = guests; }
+      });
+      document.getElementById('guest-plus').addEventListener('click', function () {
+        if (guests < 450) { guests += 50; guestEl.textContent = guests; }
+      });
+
+      document.getElementById('confirm-btn').addEventListener('click', function () {
+        document.getElementById('confirm-banner').removeAttribute('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

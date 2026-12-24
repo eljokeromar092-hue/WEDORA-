@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEDORA — لوحة الإدارة والنظام المالي</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="524220cbefa0f7a8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172B35',
+        'champagne': '#E8D8C6',
+        'gold': '#C6A477',
+        'ivory': '#F7F4EF',
+        'charcoal': '#252525',
+        'role-bride': '#B85C7A',
+        'role-groom': '#2B5B84',
+        'role-provider': '#1E6F50',
+        'role-management': '#6B4C8C',
+        'role-field': '#B46914',
+        'status-pending': '#B46914',
+        'status-confirmed': '#1D5E9A',
+        'status-progress': '#6B4C8C',
+        'status-completed': '#1E6F50',
+        'status-cancelled': '#BA1A1A',
+        'status-attention': '#C2410C',
+        'light-primary': '#172B35',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8D8C6',
+        'light-on-primary-container': '#172B35',
+        'light-secondary': '#755A33',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD7A6',
+        'light-on-secondary-container': '#291800',
+        'light-tertiary': '#211102',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#382511',
+        'light-on-tertiary-container': '#FFDCBE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#252525',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3EFE8',
+        'light-surface-container': '#EDE7DE',
+        'light-surface-container-high': '#E8E1D6',
+        'light-surface-container-highest': '#E2DBD0',
+        'light-on-surface': '#252525',
+        'light-surface-variant': '#E8D8C6',
+        'light-on-surface-variant': '#43474B',
+        'light-outline': '#73787B',
+        'light-outline-variant': '#C3C7CB',
+        'light-inverse-surface': '#172B35',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#C6A477',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full bg-light-surface flex flex-col lg:flex-row">
+
+    <!-- Persistent Admin Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 min-h-screen bg-light-primary text-light-on-primary p-gutter-xl flex flex-col justify-between border-l border-gold">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-md tracking-wider text-light-on-primary">WEDORA</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne">النظام المركزي للإدارة والمالية</span>
+        </div>
+
+        <nav aria-label="قائمة الإدارة" class="flex flex-col gap-gutter-xs">
+          <button type="button" aria-current="page" class="w-full text-right px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">dashboard</span>
+            <span>نظرة عامة والمالية</span>
+          </button>
+          <button type="button" class="w-full text-right px-gutter-md py-gutter-sm rounded-md text-champagne hover:bg-charcoal font-label text-label-lg flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">description</span>
+            <span>العقود والحجوزات</span>
+          </button>
+          <button type="button" class="w-full text-right px-gutter-md py-gutter-sm rounded-md text-champagne hover:bg-charcoal font-label text-label-lg flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">storefront</span>
+            <span>مزودو الخدمة والقاعات</span>
+          </button>
+          <button type="button" class="w-full text-right px-gutter-md py-gutter-sm rounded-md text-champagne hover:bg-charcoal font-label text-label-lg flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">engineering</span>
+            <span>العمليات الميدانية</span>
+          </button>
+          <button type="button" class="w-full text-right px-gutter-md py-gutter-sm rounded-md text-champagne hover:bg-charcoal font-label text-label-lg flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">analytics</span>
+            <span>التقارير والتحليلات</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="rounded-md bg-charcoal p-gutter-md flex flex-col gap-gutter-xs border border-gold">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne">نطاق التشغيل الحالي</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">كفر الدوار · البحيرة</span>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Area -->
+    <main class="flex-1 min-w-0 p-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Top Header -->
+      <header class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">لوحة الإدارة والنظام المالي</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">متابعة العقود المركزية، التسويات المالية مع مزودي الخدمة، وحالة الحفلات النشطة.</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-role-management text-light-on-surface">
+            <span class="inline-block w-2 h-2 rounded-full bg-role-management"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">الإدارة التنفيذية</span>
+          </span>
+          <button type="button" class="min-h-11 px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">إنشاء عقد جديد</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- KPI Grid -->
+      <section class="grid grid-cols-4 gap-gutter-md items-stretch">
+        <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">إجمالي قيمة العقود</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">1,480,000 ج.م</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-status-completed">+18% عن الشهر الماضي</span>
+        </article>
+
+        <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">المحصل الفعلي</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">642,500 ج.م</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">من 34 عقداً نشطاً</span>
+        </article>
+
+        <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">تسويات مزودي الخدمة</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">215,000 ج.م</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">5 دفعات مجدولة هذا الأسبوع</span>
+        </article>
+
+        <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">حفلات قيد التنفيذ</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">6</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">جميع الفرق الميدانية متصلة</span>
+        </article>
+      </section>
+
+      <!-- Contracts & Settlements Table -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+        <div class="p-gutter-lg border-b border-light-surface-container flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">أحدث العقود والتسويات المالية</h2>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">KAFR EL DAWWAR · LIVE</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant text-label-md text-light-on-surface-variant">
+                <th class="py-gutter-md px-gutter-lg font-label">رقم العقد</th>
+                <th class="py-gutter-md px-gutter-lg font-label">العميل والخدمة</th>
+                <th class="py-gutter-md px-gutter-lg font-label">القيمة الإجمالية</th>
+                <th class="py-gutter-md px-gutter-lg font-label">المدفوع</th>
+                <th class="py-gutter-md px-gutter-lg font-label">الحالة</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-surface-container text-body-md tabular-nums">
+              <tr>
+                <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant">#CON-2026-114</td>
+                <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface">أحمد محمود · قاعة لؤلؤة النيل</td>
+                <td class="py-gutter-md px-gutter-lg">45,000 ج.م</td>
+                <td class="py-gutter-md px-gutter-lg">12,000 ج.م</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-body-md text-status-confirmed" aria-hidden="true">verified</span>
+                    <span class="font-label text-label-sm text-light-on-surface">مؤكد</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant">#CON-2026-115</td>
+                <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface">سارة خالد · الباقة الملكية</td>
+                <td class="py-gutter-md px-gutter-lg">68,000 ج.م</td>
+                <td class="py-gutter-md px-gutter-lg">68,000 ج.م</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-body-md text-status-progress" aria-hidden="true">autorenew</span>
+                    <span class="font-label text-label-sm text-light-on-surface">قيد التنفيذ</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant">#CON-2026-119</td>
+                <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface">كريم عادل · استوديو عدسة النخبة</td>
+                <td class="py-gutter-md px-gutter-lg">8,500 ج.م</td>
+                <td class="py-gutter-md px-gutter-lg">3,000 ج.م</td>
+                <td class="py-gutter-md px-gutter-lg">
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low">
+                    <span class="material-symbols-outlined text-body-md text-status-pending" aria-hidden="true">schedule</span>
+                    <span class="font-label text-label-sm text-light-on-surface">قيد الانتظار</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>

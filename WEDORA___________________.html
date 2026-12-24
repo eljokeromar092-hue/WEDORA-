@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEDORA — لوحة مزود الخدمة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="524220cbefa0f7a8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172B35',
+        'champagne': '#E8D8C6',
+        'gold': '#C6A477',
+        'ivory': '#F7F4EF',
+        'charcoal': '#252525',
+        'role-bride': '#B85C7A',
+        'role-groom': '#2B5B84',
+        'role-provider': '#1E6F50',
+        'role-management': '#6B4C8C',
+        'role-field': '#B46914',
+        'status-pending': '#B46914',
+        'status-confirmed': '#1D5E9A',
+        'status-progress': '#6B4C8C',
+        'status-completed': '#1E6F50',
+        'status-cancelled': '#BA1A1A',
+        'status-attention': '#C2410C',
+        'light-primary': '#172B35',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8D8C6',
+        'light-on-primary-container': '#172B35',
+        'light-secondary': '#755A33',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD7A6',
+        'light-on-secondary-container': '#291800',
+        'light-tertiary': '#211102',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#382511',
+        'light-on-tertiary-container': '#FFDCBE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#252525',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3EFE8',
+        'light-surface-container': '#EDE7DE',
+        'light-surface-container-high': '#E8E1D6',
+        'light-surface-container-highest': '#E2DBD0',
+        'light-on-surface': '#252525',
+        'light-surface-variant': '#E8D8C6',
+        'light-on-surface-variant': '#43474B',
+        'light-outline': '#73787B',
+        'light-outline-variant': '#C3C7CB',
+        'light-inverse-surface': '#172B35',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#C6A477',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24 overflow-x-hidden">
+
+    <!-- Provider Top Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-surface-container-high px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex flex-col">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-lg tracking-wider text-light-primary">WEDORA</span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-surface-container-lowest border border-role-provider text-role-provider">
+            <span class="inline-block w-2 h-2 rounded-full bg-role-provider"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">مزود خدمة</span>
+          </span>
+        </div>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">قاعة لؤلؤة النيل · كفر الدوار</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../onboarding-auth/OnboardingAuth.html" aria-label="تبديل الحساب" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+          <span class="material-symbols-outlined text-title-lg">swap_horiz</span>
+        </a>
+        <button type="button" aria-label="الإشعارات" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+          <span class="material-symbols-outlined text-title-lg">notifications</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Provider Dashboard -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- KPI Summary -->
+      <section class="grid grid-cols-3 gap-gutter-sm items-stretch">
+        <article class="h-full rounded-md bg-light-primary text-light-on-primary p-gutter-md flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne">حجوزات الشهر</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary tabular-nums">14</span>
+        </article>
+
+        <article class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">طلبات جديدة</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-status-pending tabular-nums">5</span>
+        </article>
+
+        <article class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">المستحقات</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-role-provider tabular-nums">125,000 ج.م</span>
+        </article>
+      </section>
+
+      <!-- Request Filter Chips -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">طلبات الحجز والمعاينة</h1>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">DEC 2026</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+          <button type="button" data-status="all" class="req-filter shrink-0 min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md">الكل (3)</button>
+          <button type="button" data-status="pending" class="req-filter shrink-0 min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">قيد الانتظار</button>
+          <button type="button" data-status="confirmed" class="req-filter shrink-0 min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md">مؤكد</button>
+        </div>
+
+        <!-- Request Cards -->
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Request 1: Pending -->
+          <article class="req-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-status="pending">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">#WD-4092</span>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أحمد محمود · الباقة الذهبية</h2>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-status-pending">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">schedule</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">قيد الانتظار</span>
+              </span>
+            </div>
+
+            <div class="flex items-center gap-gutter-md text-body-sm text-light-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="body-sm">معاينة: 24 ديسمبر · 6:00 م</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs tabular-nums">
+                <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">groups</span>
+                <span data-design-text-token="body-sm">300 ضيف</span>
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-surface-container">
+              <button type="button" class="min-h-11 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">قبول الموعد</button>
+              <button type="button" class="min-h-11 rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md">اقتراح وقت آخر</button>
+            </div>
+          </article>
+
+          <!-- Request 2: Confirmed -->
+          <article class="req-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-status="confirmed">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">#WD-4088</span>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">سارة خالد · الباقة الملكية</h2>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-status-confirmed">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">مؤكد</span>
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant">
+              <span data-design-text-token="body-sm">حفل زفاف: 15 يناير 2027</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">68,000 ج.م</span>
+            </div>
+          </article>
+
+          <!-- Request 3: Requires Attention -->
+          <article class="req-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-status="pending">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">#WD-4081</span>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">كريم عادل · جلسة تصوير</h2>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-status-attention">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">priority_high</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">يتطلب انتباه</span>
+              </span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">بانتظار تأكيد توفر فريق الإضاءة الإضافي.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Provider Bottom Navigation -->
+    <nav aria-label="تنقل مزود الخدمة" class="fixed bottom-0 inset-x-0 z-30 max-w-[390px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <button type="button" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-role-provider">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">الرئيسية</span>
+      </button>
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg">assignment</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">الطلبات</span>
+      </button>
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg">calendar_month</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">الجدول</span>
+      </button>
+      <button type="button" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">المالية</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var filters = document.querySelectorAll('.req-filter');
+      var cards = document.querySelectorAll('.req-card');
+      filters.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-status');
+          filters.forEach(function (b) {
+            var active = b === btn;
+            b.className = active
+              ? 'req-filter shrink-0 min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+              : 'req-filter shrink-0 min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md';
+          });
+          cards.forEach(function (card) {
+            if (target === 'all' || card.getAttribute('data-status') === target) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
